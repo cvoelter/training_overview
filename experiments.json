@@ -7,8 +7,8 @@
     "branch": "main",
     "path": "4_ANALYSES/planko_report.html"
   },
-    {
-    "id": " mts_ultra",
+  {
+    "id": "mts_ultra",
     "name": "MTS Ultra",
     "description": "Matching to sample and touchscreen precision training report",
     "repo": "cvoelter/ape_mts_group",
