@@ -1,0 +1,8 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+# build output and local copies of reports (never commit unencrypted reports)
+public/
+__pycache__/
+immediate_update_workflow.txt
